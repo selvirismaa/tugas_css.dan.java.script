@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      #0f2027,
+      #0f2027 10px,
+      #203a43 10px,
+      #203a43 20px
+    );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Layout utama */
+.wrapper {
+  width: 90%;
+  max-width: 900px;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 30px;
+}
+
+/* Panel kiri */
+.info-panel {
+  color: white;
+}
+
+.info-panel h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.info-panel p {
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Panel komentar */
+.comment-panel {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Textarea */
+textarea {
+  border-radius: 15px;
+  border: 1px solid #ddd;
+  padding: 12px;
+  height: 90px;
+  resize: none;
+  font-size: 14px;
+}
+
+/* Tombol */
+button {
+  align-self: flex-end;
+  margin-top: 10px;
+  background: #203a43;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0f2027;
+}
+
+/* Error */
+#errorComment {
+  color: red;
+  font-size: 13px;
+  margin: 6px 0;
+}
+
+/* Daftar komentar */
+#commentList {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Bubble komentar */
+.comment-item {
+  background: #e3f2fd;
+  padding: 10px 14px;
+  border-radius: 15px 15px 15px 0;
+  max-width: 80%;
+  position: relative;
+}
+
+/* Text komentar */
+.comment-item p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Tombol hapus kecil */
+.comment-item button {
+  position: absolute;
+  top: 5px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  color: #555;
+  font-size: 12px;
+  cursor: pointer;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Komentar Interaktif</title>
+  <link rel="stylesheet" href="comment_style.css">
+</head>
+<body>
+
+  <div class="wrapper">
+
+    <div class="info-panel">
+      <h1>Komentar Bebas</h1>
+      <p>
+        Tulis pendapatmu, kesanmu, atau apa pun yang ingin kamu sampaikan.
+        Setiap komentar kamu akan saya tampilkan di komentarr.
+      </p>
+    </div>
+
+    <div class="comment-panel">
+      <textarea
+        id="commentInput"
+        placeholder="Ketik komentar di sini..."
+      ></textarea>
+
+      <button id="submitComment">Posting</button>
+      <p id="errorComment"></p>
+
+      <div id="commentList"></div>
+    </div>
+
+  </div>
+
+  <script src="comment_script.js"></script>
+</body>
+</html>
